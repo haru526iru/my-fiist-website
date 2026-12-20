@@ -1,0 +1,280 @@
+{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+font-family: "Yu Gothic", sans-serif;
+color: #333;
+background-color: #faf8f4;
+line-height: 1.8;
+padding-top: 80px;
+}
+
+/* ヘッダー */
+header {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 12px 5%;
+    background-color: #fff;
+     position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 100;
+}
+
+header h2 {
+    color: #75543b;
+    font-size: 26px;
+    white-space: nowrap;
+}
+nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+nav a {
+    text-decoration: none;
+    color: #444;
+    margin-left: 20px;
+    white-space: nowrap;
+}
+nav a:hover {
+    color: #a17a59;
+    transition: 0.3s;
+}
+/* メインビジュアル */
+.hero {
+min-height: 480px;
+background: linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
+            url("images/cafe.png") center/cover no-repeat;
+color: white;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+text-align: center;
+padding: 40px 20px;
+}
+
+.hero h1 {
+font-size: 42px;
+margin-bottom: 15px;
+}
+
+.hero p {
+font-size: 18px;
+margin-bottom: 30px;
+}
+
+.button {
+display: inline-block;
+background-color: white;
+color: #75543b;
+padding: 12px 35px;
+border-radius: 30px;
+text-decoration: none;
+font-weight: bold;
+}
+
+/* 各セクション */
+section:not(.hero) {
+padding: 80px 10%;
+text-align: center;
+}
+
+section h2 {
+font-size: 30px;
+color: #75543b;
+margin-bottom: 25px;
+}
+
+/* メニュー */
+.menu-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.menu-item {
+background: white;
+padding: 35px;
+border-radius: 12px;
+box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+.menu-item h3 {
+color: #75543b;
+margin-bottom: 10px;
+}
+
+/* フッター */
+footer {
+background-color: #75543b;
+color: white;
+text-align: center;
+padding: 20px;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 600px) {
+header {
+flex-direction: column;
+gap: 10px;
+}
+
+nav a {
+    margin: 0 8px;
+    font-size: 14px;
+}
+
+.hero h1 {
+    font-size: 28px;
+}
+
+section:not(.hero) {
+    padding: 55px 20px;
+}
+
+}
+/* メニュー写真 */
+.menu-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+#access a {
+    color: #75543b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#access a:hover {
+    text-decoration: underline;
+}
+/* Googleマップ */
+.map {
+    max-width: 700px;
+    margin: 35px auto 0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.map iframe {
+    display: block;
+    width: 100%;
+}
+/* スマートフォン表示の調整 */
+@media (max-width: 800px) {
+    .menu-list {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-item {
+        width: 100%;
+    }
+
+    .menu-item img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+}
+
+/* スマホ対応 */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 8px;
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 350px;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .menu-list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu-item {
+        width: 90%;
+        max-width: 400px;
+    }
+    header {
+    width: 100%;
+    padding: 12px 5%;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+header h2 {
+    width: 100%;
+    text-align: center;
+}
+
+nav {
+    justify-content: center;
+    width: 100%;
+}
+}
+/* お問い合わせボタン */
+.contact-button {
+    display: inline-block;
+    background-color: #75543b;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.contact-button:hover {
+   background-color: #5c3d2e;
+    color: #ffffff;
+}
+#access .contact-button {
+    background-color: #75543b;
+    color: #ffffff;
+    display: inline-block;
+    padding: 12px 28px;
+    text-decoration: none;
+}
+@media (max-width: 768px) {
+    section {
+        width: 100%;
+        padding: 50px 20px;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .hero {
+        width: 100%;
+        margin: 0 auto;
+    }
+}
